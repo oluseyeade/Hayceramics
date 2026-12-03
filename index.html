@@ -1,0 +1,831 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>HAYCERAMICS | Spanish Architectural Ceramic &amp; Porcelain Surfaces</title>
+  <meta name="description" content="HAYCERAMICS — Luxury Spanish ceramic and large-format porcelain surfaces designed to transform residential and architectural spaces into timeless expressions of elegance.">
+
+  <!-- Typography: Montserrat (Verified from Atlas Plan Design Reference) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+  <!-- Preload Primary Hero Slide for Instant First Paint -->
+  <link rel="preload" as="image" href="static/images/hero-brown-living-room.jpg" fetchpriority="high">
+
+  <!-- Core Stylesheets -->
+  <link rel="stylesheet" href="css/style.css?v=5">
+  <link rel="stylesheet" href="css/pages.css?v=5">
+  <link rel="stylesheet" href="css/animations.css?v=5">
+  <link rel="stylesheet" href="css/responsive.css?v=5">
+</head>
+<body data-page-depth="root">
+
+  <!-- ======================================================================
+       HEADER & MATHEMATICALLY CENTRED NAVIGATION BAR
+       ====================================================================== -->
+  <header class="site-header" id="siteHeader">
+    <div class="header-inner">
+      <!-- Mobile Menu Button (left track on <= 1080px) -->
+      <button class="mobile-menu-toggle" id="mobileMenuToggle" type="button" aria-label="Open navigation menu" aria-expanded="false" aria-controls="mobileDrawer">
+        <span class="hamburger" aria-hidden="true">
+          <span></span>
+          <span></span>
+          <span></span>
+        </span>
+      </button>
+
+      <!-- Desktop Left Navigation -->
+      <nav class="nav-group nav-group--left" aria-label="Primary left navigation">
+        <a href="index.html" class="nav-link is-active">Home</a>
+        <button type="button" class="nav-link" id="collectionsTrigger" aria-expanded="false" aria-controls="collectionsDropdown">
+          Collections
+          <svg class="nav-chevron" viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M2 4l4 4 4-4"/></svg>
+        </button>
+        <a href="pages/catalogue.html" class="nav-link">Products</a>
+      </nav>
+
+      <!-- Official HAYCERAMICS Logo — Mathematically Centred -->
+      <a href="index.html" class="header-logo" aria-label="HAYCERAMICS Home">
+        <img src="static/logos/hayceramics-logo-light.png" alt="HAYCERAMICS Spanish Tiles" class="header-logo__img header-logo__img--light">
+        <img src="static/logos/hayceramics-logo-dark.png" alt="" aria-hidden="true" class="header-logo__img header-logo__img--dark">
+      </a>
+
+      <!-- Desktop Right Navigation + Search -->
+      <nav class="nav-group nav-group--right" aria-label="Primary right navigation">
+        <a href="pages/inspiration.html" class="nav-link">Inspiration</a>
+        <a href="pages/about.html" class="nav-link">About</a>
+        <a href="pages/contact.html" class="nav-link">Contact</a>
+        <div class="nav-utilities">
+          <button type="button" class="header-icon-btn" id="searchToggle" aria-label="Search collections and products" aria-expanded="false" aria-controls="searchDrawer">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="7.5"></circle><line x1="20" y1="20" x2="16.4" y2="16.4"></line></svg>
+          </button>
+          <a href="pages/login.html" class="header-icon-btn header-account-btn" data-account-link aria-label="Customer Account">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="8" r="4"></circle><path d="M4 20a8 8 0 0116 0"></path></svg>
+          </a>
+          <button type="button" class="header-icon-btn header-bag-btn" data-cart-open aria-label="Open project bag and saved items">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 7h12l-1 13H7L6 7z"></path><path d="M9 7V5a3 3 0 016 0v2"></path></svg>
+            <span class="header-bag-badge" data-cart-badge>0</span>
+          </button>
+        </div>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Collections Mega Dropdown (Atlas Plan Product-Led Material Effects) -->
+  <div class="mega-dropdown" id="collectionsDropdown" role="region" aria-label="Tile Collections">
+    <div class="mega-dropdown__inner">
+      <div class="mega-dropdown__head">
+        <span class="mega-dropdown__title">Surface Collections by Material Effect</span>
+        <a href="pages/catalogue.html" class="link-arrow">View Full Catalogue <span aria-hidden="true">&rarr;</span></a>
+      </div>
+      <div class="mega-dropdown__grid">
+        <a href="pages/catalogue.html?collection=marble-effect" class="mega-card">
+          <div class="mega-card__media">
+            <img src="static/images/lounge-calacatta-bar.webp" alt="Marble Effect porcelain surfaces" loading="lazy">
+          </div>
+          <div class="mega-card__name">Marble Effect</div>
+          <div class="mega-card__meta">14 Architectural Slabs</div>
+        </a>
+        <a href="pages/catalogue.html?collection=stone-effect" class="mega-card">
+          <div class="mega-card__media">
+            <img src="static/images/collection-stone-effect.jpg" alt="Stone Effect limestone tiles" loading="lazy">
+          </div>
+          <div class="mega-card__name">Stone Effect</div>
+          <div class="mega-card__meta">11 Mineral Surfaces</div>
+        </a>
+        <a href="pages/catalogue.html?collection=concrete-effect" class="mega-card">
+          <div class="mega-card__media">
+            <img src="static/images/kitchen-minimal-stone.webp" alt="Concrete Effect porcelain slabs" loading="lazy">
+          </div>
+          <div class="mega-card__name">Concrete Effect</div>
+          <div class="mega-card__meta">9 Matte Finishes</div>
+        </a>
+        <a href="pages/catalogue.html?collection=wood-effect" class="mega-card">
+          <div class="mega-card__media">
+            <img src="static/images/collection-wood-effect.jpg" alt="Wood Effect porcelain planks" loading="lazy">
+          </div>
+          <div class="mega-card__name">Wood Effect</div>
+          <div class="mega-card__meta">8 Natural Grains</div>
+        </a>
+        <a href="pages/catalogue.html?collection=metallic-finishes" class="mega-card">
+          <div class="mega-card__media">
+            <img src="static/images/collection-metallic-effect.jpg" alt="Metallic Finishes feature slabs" loading="lazy">
+          </div>
+          <div class="mega-card__name">Metallic Finishes</div>
+          <div class="mega-card__meta">6 Brushed Surfaces</div>
+        </a>
+        <a href="pages/catalogue.html?collection=contemporary-surfaces" class="mega-card">
+          <div class="mega-card__media">
+            <img src="static/images/collection-contemporary-surfaces.jpg" alt="Contemporary Surfaces ceramic walls" loading="lazy">
+          </div>
+          <div class="mega-card__name">Contemporary Surfaces</div>
+          <div class="mega-card__meta">10 Sculpted Finishes</div>
+        </a>
+      </div>
+    </div>
+  </div>
+
+  <!-- Header Search Drawer -->
+  <div class="search-drawer" id="searchDrawer" role="region" aria-label="Search HAYCERAMICS surfaces">
+    <div class="search-drawer__inner">
+      <div class="search-form">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true">
+          <circle cx="11" cy="11" r="7.5"></circle>
+          <line x1="20" y1="20" x2="16.4" y2="16.4"></line>
+        </svg>
+        <input type="search" id="headerSearchInput" class="search-form__input" placeholder="Search surfaces, collections, finishes or SKUs (e.g. Calacatta, Matte, HC-MB-101)..." autocomplete="off">
+        <button type="button" class="header-icon-btn" id="searchClose" aria-label="Close search">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true">
+            <line x1="6" y1="6" x2="18" y2="18"></line>
+            <line x1="18" y1="6" x2="6" y2="18"></line>
+          </svg>
+        </button>
+      </div>
+      <div class="search-results" id="headerSearchResults"></div>
+    </div>
+  </div>
+
+  <!-- Mobile Navigation Drawer -->
+  <div class="mobile-drawer" id="mobileDrawer" role="dialog" aria-modal="true" aria-label="Mobile Navigation">
+    <div class="mobile-drawer__backdrop" id="mobileDrawerBackdrop"></div>
+    <div class="mobile-drawer__panel">
+      <div class="mobile-drawer__top">
+        <img src="static/logos/hayceramics-logo-light.png" alt="HAYCERAMICS" class="mobile-drawer__logo">
+        <button type="button" class="header-icon-btn" id="mobileDrawerClose" aria-label="Close navigation menu">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true">
+            <line x1="6" y1="6" x2="18" y2="18"></line>
+            <line x1="18" y1="6" x2="6" y2="18"></line>
+          </svg>
+        </button>
+      </div>
+
+      <nav class="mobile-drawer__nav" aria-label="Mobile navigation">
+        <a href="index.html" class="mobile-drawer__link">Home</a>
+        <button type="button" class="mobile-drawer__link" id="mobileCollectionsToggle" aria-expanded="false">
+          <span>Collections</span>
+          <span aria-hidden="true">+</span>
+        </button>
+        <div class="mobile-drawer__sublist" id="mobileCollectionsList">
+          <a href="pages/catalogue.html?collection=marble-effect">Marble Effect</a>
+          <a href="pages/catalogue.html?collection=stone-effect">Stone Effect</a>
+          <a href="pages/catalogue.html?collection=concrete-effect">Concrete Effect</a>
+          <a href="pages/catalogue.html?collection=wood-effect">Wood Effect</a>
+          <a href="pages/catalogue.html?collection=metallic-finishes">Metallic Finishes</a>
+          <a href="pages/catalogue.html?collection=contemporary-surfaces">Contemporary Surfaces</a>
+        </div>
+        <a href="pages/catalogue.html" class="mobile-drawer__link">Products</a>
+        <a href="pages/inspiration.html" class="mobile-drawer__link">Inspiration</a>
+        <a href="pages/about.html" class="mobile-drawer__link">About</a>
+        <a href="pages/contact.html" class="mobile-drawer__link">Contact</a>
+        <a href="pages/login.html" class="mobile-drawer__link" data-account-mobile-link>Sign In / Register</a>
+      </nav>
+
+      <div class="mobile-drawer__footer">
+        <span class="eyebrow" style="margin-bottom:0.5rem;">Follow HAYCERAMICS</span>
+        <div class="mobile-drawer__social">
+          <a href="https://www.instagram.com/" target="_blank" rel="noopener noreferrer" aria-label="HAYCERAMICS on Instagram">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2.2c3.2 0 3.6 0 4.9.1 1.2.1 1.8.2 2.2.4.6.2 1 .5 1.4.9.4.4.7.8.9 1.4.2.4.4 1.1.4 2.2.1 1.3.1 1.6.1 4.8s0 3.6-.1 4.9c-.1 1.2-.2 1.8-.4 2.2-.2.6-.5 1-.9 1.4-.4.4-.8.7-1.4.9-.4.2-1.1.4-2.2.4-1.3.1-1.6.1-4.9.1s-3.6 0-4.9-.1c-1.2-.1-1.8-.2-2.2-.4a3.9 3.9 0 01-1.4-.9 3.9 3.9 0 01-.9-1.4c-.2-.4-.4-1.1-.4-2.2-.1-1.3-.1-1.6-.1-4.9s0-3.6.1-4.9c.1-1.2.2-1.8.4-2.2.2-.6.5-1 .9-1.4.4-.4.8-.7 1.4-.9.4-.2 1.1-.4 2.2-.4 1.3-.1 1.6-.1 4.9-.1M12 0C8.7 0 8.3 0 7.1.1 5.8.1 4.9.3 4.2.6c-.8.3-1.5.7-2.2 1.4A6 6 0 00.6 4.2C.3 4.9.1 5.8.1 7.1 0 8.3 0 8.7 0 12s0 3.7.1 4.9c.1 1.3.3 2.1.6 2.9.3.8.7 1.5 1.4 2.2.7.7 1.4 1.1 2.2 1.4.8.3 1.6.5 2.9.6 1.2.1 1.6.1 4.9.1s3.7 0 4.9-.1c1.3-.1 2.1-.3 2.9-.6.8-.3 1.5-.7 2.2-1.4.7-.7 1.1-1.4 1.4-2.2.3-.8.5-1.6.6-2.9.1-1.2.1-1.6.1-4.9s0-3.7-.1-4.9c-.1-1.3-.3-2.1-.6-2.9-.3-.8-.7-1.5-1.4-2.2A6 6 0 0019.8.6c-.8-.3-1.6-.5-2.9-.6C15.7 0 15.3 0 12 0zm0 5.8a6.2 6.2 0 100 12.4 6.2 6.2 0 000-12.4zm0 10.2a4 4 0 110-8 4 4 0 010 8zm6.4-11.9a1.4 1.4 0 100 2.9 1.4 1.4 0 000-2.9z"/></svg>
+          </a>
+          <a href="https://www.facebook.com/" target="_blank" rel="noopener noreferrer" aria-label="HAYCERAMICS on Facebook">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M13.5 22v-8.8h3l.5-3.4h-3.5V7.6c0-1 .3-1.7 1.7-1.7h1.9V2.8c-.3 0-1.5-.1-2.8-.1-2.8 0-4.7 1.7-4.7 4.8v2.7H6.5v3.4h3.1V22h3.9z"/></svg>
+          </a>
+          <a href="https://www.pinterest.com/" target="_blank" rel="noopener noreferrer" aria-label="HAYCERAMICS on Pinterest">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12.2 2C6.5 2 3.5 5.9 3.5 10.1c0 2.1 1.1 4.7 2.9 5.5.3.1.5.1.6-.2l.5-2c0-.2 0-.3-.1-.5-.6-.7-1-2-1-3.2 0-3.1 2.3-6 6.2-6 3.4 0 5.7 2.2 5.7 5.4 0 3.7-1.9 6.3-4.3 6.3-1.3 0-2.3-1.1-2-2.5.4-1.6 1.1-3.3 1.1-4.5 0-1-.6-1.9-1.7-1.9-1.4 0-2.5 1.4-2.5 3.3 0 1.2.4 2 .4 2l-1.6 6.9c-.4 1.8-.1 4.2 0 4.4 0 .1.2.2.3.1.1-.2 1.8-2.3 2.3-4.2l.9-3.4c.5.9 1.8 1.6 3.2 1.6 4.2 0 7.2-3.9 7.2-8.7C21.7 5.5 17.8 2 12.2 2z"/></svg>
+          </a>
+          <a href="https://www.youtube.com/" target="_blank" rel="noopener noreferrer" aria-label="HAYCERAMICS on YouTube">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M23.5 6.2a3 3 0 00-2.1-2.1C19.5 3.6 12 3.6 12 3.6s-7.5 0-9.4.5A3 3 0 00.5 6.2 31.2 31.2 0 000 12a31.2 31.2 0 00.5 5.8 3 3 0 002.1 2.1c1.9.5 9.4.5 9.4.5s7.5 0 9.4-.5a3 3 0 002.1-2.1A31.2 31.2 0 0024 12a31.2 31.2 0 00-.5-5.8zM9.6 15.6V8.4l6.3 3.6-6.3 3.6z"/></svg>
+          </a>
+          <a href="https://wa.me/34000000000" data-whatsapp-link target="_blank" rel="noopener noreferrer" aria-label="Chat with HAYCERAMICS on WhatsApp">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M20.52 3.48A11.82 11.82 0 0012.06 0C5.5 0 .16 5.34.16 11.9c0 2.1.55 4.15 1.59 5.95L0 24l6.33-1.66a11.86 11.86 0 005.73 1.46h.01c6.56 0 11.9-5.34 11.9-11.9 0-3.18-1.24-6.17-3.45-8.42zm-8.46 18.3h-.01a9.87 9.87 0 01-5.04-1.38l-.36-.21-3.76.99 1-3.66-.24-.38a9.86 9.86 0 01-1.51-5.24c0-5.45 4.44-9.89 9.9-9.89 2.64 0 5.13 1.03 6.99 2.9a9.82 9.82 0 012.9 7c0 5.45-4.44 9.87-9.87 9.87zm5.42-7.41c-.3-.15-1.76-.87-2.03-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.94 1.17-.17.2-.35.22-.64.07-.3-.15-1.26-.46-2.4-1.48-.89-.79-1.49-1.77-1.66-2.07-.17-.3-.02-.46.13-.61.13-.13.3-.35.45-.52.15-.17.2-.3.3-.5.1-.2.05-.37-.02-.52-.08-.15-.67-1.61-.92-2.21-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.07-.8.37-.27.3-1.04 1.02-1.04 2.48s1.07 2.88 1.22 3.08c.15.2 2.1 3.21 5.09 4.5.71.31 1.27.49 1.7.63.71.23 1.36.2 1.87.12.57-.09 1.76-.72 2.01-1.41.25-.69.25-1.29.17-1.41-.07-.13-.27-.2-.57-.35z"/></svg>
+          </a>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ======================================================================
+       STICKY VERTICAL SOCIAL MEDIA RAIL (FIXED LEFT EDGE — DESKTOP)
+       ====================================================================== -->
+  <aside class="social-rail" aria-label="HAYCERAMICS Social Media">
+    <a class="social-rail__link" href="https://www.instagram.com/" target="_blank" rel="noopener noreferrer" aria-label="Follow HAYCERAMICS on Instagram">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.2c3.2 0 3.6 0 4.9.1 1.2.1 1.8.2 2.2.4.6.2 1 .5 1.4.9.4.4.7.8.9 1.4.2.4.4 1.1.4 2.2.1 1.3.1 1.6.1 4.8s0 3.6-.1 4.9c-.1 1.2-.2 1.8-.4 2.2-.2.6-.5 1-.9 1.4-.4.4-.8.7-1.4.9-.4.2-1.1.4-2.2.4-1.3.1-1.6.1-4.9.1s-3.6 0-4.9-.1c-1.2-.1-1.8-.2-2.2-.4a3.9 3.9 0 01-1.4-.9 3.9 3.9 0 01-.9-1.4c-.2-.4-.4-1.1-.4-2.2-.1-1.3-.1-1.6-.1-4.9s0-3.6.1-4.9c.1-1.2.2-1.8.4-2.2.2-.6.5-1 .9-1.4.4-.4.8-.7 1.4-.9.4-.2 1.1-.4 2.2-.4 1.3-.1 1.6-.1 4.9-.1M12 0C8.7 0 8.3 0 7.1.1 5.8.1 4.9.3 4.2.6c-.8.3-1.5.7-2.2 1.4A6 6 0 00.6 4.2C.3 4.9.1 5.8.1 7.1 0 8.3 0 8.7 0 12s0 3.7.1 4.9c.1 1.3.3 2.1.6 2.9.3.8.7 1.5 1.4 2.2.7.7 1.4 1.1 2.2 1.4.8.3 1.6.5 2.9.6 1.2.1 1.6.1 4.9.1s3.7 0 4.9-.1c1.3-.1 2.1-.3 2.9-.6.8-.3 1.5-.7 2.2-1.4.7-.7 1.1-1.4 1.4-2.2.3-.8.5-1.6.6-2.9.1-1.2.1-1.6.1-4.9s0-3.7-.1-4.9c-.1-1.3-.3-2.1-.6-2.9-.3-.8-.7-1.5-1.4-2.2A6 6 0 0019.8.6c-.8-.3-1.6-.5-2.9-.6C15.7 0 15.3 0 12 0zm0 5.8a6.2 6.2 0 100 12.4 6.2 6.2 0 000-12.4zm0 10.2a4 4 0 110-8 4 4 0 010 8zm6.4-11.9a1.4 1.4 0 100 2.9 1.4 1.4 0 000-2.9z"/></svg>
+      <span class="social-rail__tooltip">Instagram</span>
+    </a>
+    <a class="social-rail__link" href="https://www.facebook.com/" target="_blank" rel="noopener noreferrer" aria-label="Follow HAYCERAMICS on Facebook">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M13.5 22v-8.8h3l.5-3.4h-3.5V7.6c0-1 .3-1.7 1.7-1.7h1.9V2.8c-.3 0-1.5-.1-2.8-.1-2.8 0-4.7 1.7-4.7 4.8v2.7H6.5v3.4h3.1V22h3.9z"/></svg>
+      <span class="social-rail__tooltip">Facebook</span>
+    </a>
+    <a class="social-rail__link" href="https://www.pinterest.com/" target="_blank" rel="noopener noreferrer" aria-label="Follow HAYCERAMICS on Pinterest">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12.2 2C6.5 2 3.5 5.9 3.5 10.1c0 2.1 1.1 4.7 2.9 5.5.3.1.5.1.6-.2l.5-2c0-.2 0-.3-.1-.5-.6-.7-1-2-1-3.2 0-3.1 2.3-6 6.2-6 3.4 0 5.7 2.2 5.7 5.4 0 3.7-1.9 6.3-4.3 6.3-1.3 0-2.3-1.1-2-2.5.4-1.6 1.1-3.3 1.1-4.5 0-1-.6-1.9-1.7-1.9-1.4 0-2.5 1.4-2.5 3.3 0 1.2.4 2 .4 2l-1.6 6.9c-.4 1.8-.1 4.2 0 4.4 0 .1.2.2.3.1.1-.2 1.8-2.3 2.3-4.2l.9-3.4c.5.9 1.8 1.6 3.2 1.6 4.2 0 7.2-3.9 7.2-8.7C21.7 5.5 17.8 2 12.2 2z"/></svg>
+      <span class="social-rail__tooltip">Pinterest</span>
+    </a>
+    <a class="social-rail__link" href="https://www.youtube.com/" target="_blank" rel="noopener noreferrer" aria-label="Follow HAYCERAMICS on YouTube">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M23.5 6.2a3 3 0 00-2.1-2.1C19.5 3.6 12 3.6 12 3.6s-7.5 0-9.4.5A3 3 0 00.5 6.2 31.2 31.2 0 000 12a31.2 31.2 0 00.5 5.8 3 3 0 002.1 2.1c1.9.5 9.4.5 9.4.5s7.5 0 9.4-.5a3 3 0 002.1-2.1A31.2 31.2 0 0024 12a31.2 31.2 0 00-.5-5.8zM9.6 15.6V8.4l6.3 3.6-6.3 3.6z"/></svg>
+      <span class="social-rail__tooltip">YouTube</span>
+    </a>
+    <a class="social-rail__link" href="https://wa.me/34000000000" data-whatsapp-link target="_blank" rel="noopener noreferrer" aria-label="Chat with HAYCERAMICS on WhatsApp">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20.52 3.48A11.82 11.82 0 0012.06 0C5.5 0 .16 5.34.16 11.9c0 2.1.55 4.15 1.59 5.95L0 24l6.33-1.66a11.86 11.86 0 005.73 1.46h.01c6.56 0 11.9-5.34 11.9-11.9 0-3.18-1.24-6.17-3.45-8.42zm-8.46 18.3h-.01a9.87 9.87 0 01-5.04-1.38l-.36-.21-3.76.99 1-3.66-.24-.38a9.86 9.86 0 01-1.51-5.24c0-5.45 4.44-9.89 9.9-9.89 2.64 0 5.13 1.03 6.99 2.9a9.82 9.82 0 012.9 7c0 5.45-4.44 9.87-9.87 9.87zm5.42-7.41c-.3-.15-1.76-.87-2.03-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.94 1.17-.17.2-.35.22-.64.07-.3-.15-1.26-.46-2.4-1.48-.89-.79-1.49-1.77-1.66-2.07-.17-.3-.02-.46.13-.61.13-.13.3-.35.45-.52.15-.17.2-.3.3-.5.1-.2.05-.37-.02-.52-.08-.15-.67-1.61-.92-2.21-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.07-.8.37-.27.3-1.04 1.02-1.04 2.48s1.07 2.88 1.22 3.08c.15.2 2.1 3.21 5.09 4.5.71.31 1.27.49 1.7.63.71.23 1.36.2 1.87.12.57-.09 1.76-.72 2.01-1.41.25-.69.25-1.29.17-1.41-.07-.13-.27-.2-.57-.35z"/></svg>
+      <span class="social-rail__tooltip">WhatsApp</span>
+    </a>
+  </aside>
+
+  <main id="mainContent">
+
+    <!-- ====================================================================
+         SECTION A: HOMEPAGE HERO — LUXURY CINEMATIC IMAGE CAROUSEL (7 SLIDES)
+         ==================================================================== -->
+    <section
+      class="hero hero--carousel"
+      id="heroCarousel"
+      role="region"
+      aria-roledescription="carousel"
+      aria-label="HAYCERAMICS Luxury Spanish Porcelain Interiors">
+      <div class="hero__media hero-carousel__track">
+        <figure class="hero-carousel__slide is-active" data-slide-index="0" data-slide-label="Luxury Brown Living Room" aria-hidden="false">
+          <img
+            src="static/images/hero-brown-living-room.jpg"
+            alt="Spacious luxury brown and chocolate contemporary living room with large-format polished veined Spanish porcelain floor tiles and Emperador marble-effect fireplace wall"
+            class="hero-carousel__img hero-carousel__img--pos-living"
+            loading="eager"
+            fetchpriority="high"
+            decoding="async">
+        </figure>
+
+        <figure class="hero-carousel__slide" data-slide-index="1" data-slide-label="Luxury Spanish Porcelain Bathroom" aria-hidden="true">
+          <img
+            src="static/images/hero-luxury-bathroom.jpg"
+            alt="Luxury spacious bathroom clad wall-to-floor in cream and warm brown-veined Spanish marble-effect porcelain slabs with freestanding soaking tub and walk-in shower"
+            class="hero-carousel__img hero-carousel__img--pos-bath"
+            loading="lazy"
+            decoding="async">
+        </figure>
+
+        <figure class="hero-carousel__slide" data-slide-index="2" data-slide-label="Contemporary Luxury Kitchen" aria-hidden="true">
+          <img
+            src="static/images/kitchen-minimal-stone.webp"
+            alt="Spacious contemporary architectural kitchen featuring warm walnut cabinetry, monolithic matte stone-effect island and seamless large-format beige porcelain floor tiles"
+            class="hero-carousel__img hero-carousel__img--pos-kitchen"
+            loading="lazy"
+            decoding="async">
+        </figure>
+
+        <figure class="hero-carousel__slide" data-slide-index="3" data-slide-label="Grand Modern Living Room" aria-hidden="true">
+          <img
+            src="static/images/hero-grand-modern-living.jpg"
+            alt="Double-height contemporary coastal living room with expansive polished white Statuario marble-effect Spanish porcelain floor slabs and bookmatched fireplace wall"
+            class="hero-carousel__img hero-carousel__img--pos-modern-living"
+            loading="lazy"
+            decoding="async">
+        </figure>
+
+        <figure class="hero-carousel__slide" data-slide-index="4" data-slide-label="Luxury Master Bedroom" aria-hidden="true">
+          <img
+            src="static/images/hero-master-bedroom.jpg"
+            alt="Spacious contemporary master bedroom with matte beige limestone-effect porcelain flooring and backlit bronze-veined brown marble porcelain headboard wall"
+            class="hero-carousel__img hero-carousel__img--pos-bedroom"
+            loading="lazy"
+            decoding="async">
+        </figure>
+
+        <figure class="hero-carousel__slide" data-slide-index="5" data-slide-label="Premium Open-Plan Dining Area" aria-hidden="true">
+          <img
+            src="static/images/hero-dining-living.jpg"
+            alt="Open-plan architectural dining and living space with continuous honed cream-and-beige Spanish porcelain floor slabs, dark walnut dining table and natural Mediterranean daylight"
+            class="hero-carousel__img hero-carousel__img--pos-dining"
+            loading="lazy"
+            decoding="async">
+        </figure>
+
+        <figure class="hero-carousel__slide" data-slide-index="6" data-slide-label="Architectural Statement Lounge" aria-hidden="true">
+          <img
+            src="static/images/lounge-calacatta-bar.webp"
+            alt="Grand contemporary architectural lounge featuring large-format Calacatta gold-veined Spanish porcelain slabs, walnut timber slats and seamless limestone-effect flooring"
+            class="hero-carousel__img hero-carousel__img--pos-statement"
+            loading="lazy"
+            decoding="async">
+        </figure>
+
+        <div class="hero__scrim hero__scrim--carousel" aria-hidden="true"></div>
+      </div>
+
+      <div class="container hero__content">
+        <div class="hero__inner">
+          <span class="hero__brand-tag">HAYCERAMICS &mdash; Spanish Architectural Surfaces</span>
+          <h1 class="hero__title">The Art of Refined Surfaces</h1>
+          <p class="hero__subtitle">Discover exceptional ceramic surfaces designed to transform spaces into timeless expressions of elegance.</p>
+          <div class="hero__actions">
+            <a href="#collections" class="btn btn--primary-light">Explore Collections</a>
+            <a href="pages/showroom.html" class="btn btn--outline-light">Enter Virtual Showroom</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Luxury Architectural Carousel Controls & Slide Indicators -->
+      <div class="hero-carousel__dock" aria-label="Hero showcase controls">
+        <div class="hero-carousel__meta" aria-live="polite">
+          <span class="hero-carousel__counter" id="heroSlideCounter">01 / 07</span>
+          <span class="hero-carousel__divider" aria-hidden="true"></span>
+          <span class="hero-carousel__caption" id="heroSlideCaption">Luxury Brown Living Room</span>
+        </div>
+
+        <div class="hero-carousel__bar">
+          <div class="hero-carousel__indicators" role="tablist" aria-label="Choose hero interior scene">
+            <button type="button" class="hero-carousel__dot is-active" data-slide-to="0" role="tab" aria-selected="true" aria-label="Slide 1: Luxury Brown Living Room"><span class="hero-carousel__dot-fill"></span></button>
+            <button type="button" class="hero-carousel__dot" data-slide-to="1" role="tab" aria-selected="false" aria-label="Slide 2: Luxury Spanish Porcelain Bathroom"><span class="hero-carousel__dot-fill"></span></button>
+            <button type="button" class="hero-carousel__dot" data-slide-to="2" role="tab" aria-selected="false" aria-label="Slide 3: Contemporary Luxury Kitchen"><span class="hero-carousel__dot-fill"></span></button>
+            <button type="button" class="hero-carousel__dot" data-slide-to="3" role="tab" aria-selected="false" aria-label="Slide 4: Grand Modern Living Room"><span class="hero-carousel__dot-fill"></span></button>
+            <button type="button" class="hero-carousel__dot" data-slide-to="4" role="tab" aria-selected="false" aria-label="Slide 5: Luxury Master Bedroom"><span class="hero-carousel__dot-fill"></span></button>
+            <button type="button" class="hero-carousel__dot" data-slide-to="5" role="tab" aria-selected="false" aria-label="Slide 6: Premium Open-Plan Dining Area"><span class="hero-carousel__dot-fill"></span></button>
+            <button type="button" class="hero-carousel__dot" data-slide-to="6" role="tab" aria-selected="false" aria-label="Slide 7: Architectural Statement Lounge"><span class="hero-carousel__dot-fill"></span></button>
+          </div>
+
+          <div class="hero-carousel__nav">
+            <button type="button" class="hero-carousel__btn" id="heroPrevBtn" aria-label="Previous interior slide">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="15 18 9 12 15 6"></polyline></svg>
+            </button>
+            <button type="button" class="hero-carousel__btn" id="heroPauseBtn" aria-label="Pause automatic slideshow" aria-pressed="false">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="6" y="5" width="3.5" height="14" fill="currentColor"></rect><rect x="14.5" y="5" width="3.5" height="14" fill="currentColor"></rect></svg>
+            </button>
+            <button type="button" class="hero-carousel__btn" id="heroNextBtn" aria-label="Next interior slide">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="9 18 15 12 9 6"></polyline></svg>
+            </button>
+          </div>
+        </div>
+      </div>
+
+      <a href="#introduction" class="hero__scroll" aria-label="Scroll to introduction">
+        <span>Scroll</span>
+        <span class="hero__scroll-line" aria-hidden="true"></span>
+      </a>
+    </section>
+
+    <!-- ====================================================================
+         SECTION B: EDITORIAL BRAND INTRODUCTION
+         ==================================================================== -->
+    <section class="section section--warm-white" id="introduction">
+      <div class="container">
+        <div class="intro-statement reveal">
+          <span class="eyebrow eyebrow--centered">Spanish Ceramic Architecture</span>
+          <p class="intro-statement__lead">
+            Large-format Spanish porcelain and ceramic surfaces conceived for discerning residential, hospitality and commercial interiors.
+          </p>
+          <p class="intro-statement__body">
+            HAYCERAMICS brings together timeless natural aesthetics and contemporary architectural precision. From bookmatched marble-effect slabs to understated limestone and brushed metallic finishes, every collection is curated for continuity, quiet luxury and enduring performance.
+          </p>
+        </div>
+
+        <div class="intro-pillars">
+          <div class="pillar reveal reveal-delay-1">
+            <span class="pillar__index">01 / SCALE</span>
+            <h2 class="pillar__title">Architectural Large Formats</h2>
+            <p class="pillar__text">Expansive rectified slabs up to 162 &times; 324 cm minimise grout lines to deliver fluid, unbroken planes across floors, walls and bespoke kitchen islands.</p>
+          </div>
+          <div class="pillar reveal reveal-delay-2">
+            <span class="pillar__index">02 / MATERIALITY</span>
+            <h2 class="pillar__title">Curated Spanish Craft</h2>
+            <p class="pillar__text">Refined mineral veining, honed matte textures and subtle satin glazes crafted to capture natural daylight with authentic tactile depth.</p>
+          </div>
+          <div class="pillar reveal reveal-delay-3">
+            <span class="pillar__index">03 / VERSATILITY</span>
+            <h2 class="pillar__title">Seamless Spatial Continuity</h2>
+            <p class="pillar__text">Engineered porcelain stoneware suited to living salons, bespoke kitchens, spa bathrooms, grand lobbies and architectural outdoor terraces.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ====================================================================
+         SECTION C: TILE COLLECTIONS (6 MATERIAL EFFECTS)
+         ==================================================================== -->
+    <section class="section section--off-white" id="collections">
+      <div class="container">
+        <div class="section-header reveal">
+          <div>
+            <span class="eyebrow">Material Collections</span>
+            <h2 class="section-title">Surfaces by Aesthetic Effect</h2>
+            <p class="section-subtitle">Explore six architectural families designed to harmonise light, texture and proportion across modern spaces.</p>
+          </div>
+          <a href="pages/catalogue.html" class="link-arrow">All Collections <span aria-hidden="true">&rarr;</span></a>
+        </div>
+
+        <div class="collections-grid">
+          <a href="pages/catalogue.html?collection=marble-effect" class="collection-card reveal reveal-delay-1">
+            <div class="collection-card__media">
+              <img src="static/images/lounge-calacatta-bar.webp" alt="Marble Effect architectural slabs in a luxury bar lounge" loading="lazy">
+              <span class="collection-card__tag">01 &middot; Marble</span>
+            </div>
+            <div class="collection-card__body">
+              <h3 class="collection-card__title">Marble Effect</h3>
+              <p class="collection-card__desc">Calacatta gold veining, Statuario clarity and dramatic dark stone slabs for sculptural residential and hospitality statements.</p>
+              <div class="collection-card__footer">
+                <span>Explore Collection</span>
+                <span class="collection-card__arrow" aria-hidden="true">&rarr;</span>
+              </div>
+            </div>
+          </a>
+
+          <a href="pages/catalogue.html?collection=stone-effect" class="collection-card reveal reveal-delay-2">
+            <div class="collection-card__media">
+              <img src="static/images/collection-stone-effect.jpg" alt="Stone Effect warm travertine architectural living room" loading="lazy">
+              <span class="collection-card__tag">02 &middot; Stone</span>
+            </div>
+            <div class="collection-card__body">
+              <h3 class="collection-card__title">Stone Effect</h3>
+              <p class="collection-card__desc">Sunlit travertine and Mediterranean limestone textures offering calm tonal warmth and refined tactile restraint.</p>
+              <div class="collection-card__footer">
+                <span>Explore Collection</span>
+                <span class="collection-card__arrow" aria-hidden="true">&rarr;</span>
+              </div>
+            </div>
+          </a>
+
+          <a href="pages/catalogue.html?collection=concrete-effect" class="collection-card reveal reveal-delay-3">
+            <div class="collection-card__media">
+              <img src="static/images/kitchen-minimal-stone.webp" alt="Concrete Effect dark monolithic kitchen island and stone floor" loading="lazy">
+              <span class="collection-card__tag">03 &middot; Concrete</span>
+            </div>
+            <div class="collection-card__body">
+              <h3 class="collection-card__title">Concrete Effect</h3>
+              <p class="collection-card__desc">Monolithic matte porcelain and architectural micro-cement surfaces engineered for minimalist kitchens and galleries.</p>
+              <div class="collection-card__footer">
+                <span>Explore Collection</span>
+                <span class="collection-card__arrow" aria-hidden="true">&rarr;</span>
+              </div>
+            </div>
+          </a>
+
+          <a href="pages/catalogue.html?collection=wood-effect" class="collection-card reveal reveal-delay-1">
+            <div class="collection-card__media">
+              <img src="static/images/collection-wood-effect.jpg" alt="Wood Effect smoked oak porcelain planks in a Mediterranean villa" loading="lazy">
+              <span class="collection-card__tag">04 &middot; Wood</span>
+            </div>
+            <div class="collection-card__body">
+              <h3 class="collection-card__title">Wood Effect</h3>
+              <p class="collection-card__desc">Large-format smoked oak porcelain planks pairing natural timber grain warmth with effortless waterproof resilience.</p>
+              <div class="collection-card__footer">
+                <span>Explore Collection</span>
+                <span class="collection-card__arrow" aria-hidden="true">&rarr;</span>
+              </div>
+            </div>
+          </a>
+
+          <a href="pages/catalogue.html?collection=metallic-finishes" class="collection-card reveal reveal-delay-2">
+            <div class="collection-card__media">
+              <img src="static/images/collection-metallic-effect.jpg" alt="Metallic Finishes oxidised bronze feature wall" loading="lazy">
+              <span class="collection-card__tag">05 &middot; Metallic</span>
+            </div>
+            <div class="collection-card__body">
+              <h3 class="collection-card__title">Metallic Finishes</h3>
+              <p class="collection-card__desc">Oxidised bronze and dark satin metallic porcelain panels crafted to elevate cove-lit architectural feature walls.</p>
+              <div class="collection-card__footer">
+                <span>Explore Collection</span>
+                <span class="collection-card__arrow" aria-hidden="true">&rarr;</span>
+              </div>
+            </div>
+          </a>
+
+          <a href="pages/catalogue.html?collection=contemporary-surfaces" class="collection-card reveal reveal-delay-3">
+            <div class="collection-card__media">
+              <img src="static/images/collection-contemporary-surfaces.jpg" alt="Contemporary Surfaces fluted cream ceramic wall and travertine basin" loading="lazy">
+              <span class="collection-card__tag">06 &middot; Contemporary</span>
+            </div>
+            <div class="collection-card__body">
+              <h3 class="collection-card__title">Contemporary Surfaces</h3>
+              <p class="collection-card__desc">Fluted architectural reliefs and serene off-white micro-terrazzo finishes tailored for minimalist sanctuary interiors.</p>
+              <div class="collection-card__footer">
+                <span>Explore Collection</span>
+                <span class="collection-card__arrow" aria-hidden="true">&rarr;</span>
+              </div>
+            </div>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ====================================================================
+         SECTION D: FEATURED PRODUCTS
+         ==================================================================== -->
+    <section class="section section--warm-white" id="featured-products">
+      <div class="container">
+        <div class="section-header reveal">
+          <div>
+            <span class="eyebrow">Signature Selection</span>
+            <h2 class="section-title">Featured Porcelain Surfaces</h2>
+            <p class="section-subtitle">Selected flagship slabs showcasing the breadth of HAYCERAMICS formats, finishes and mineral palettes.</p>
+          </div>
+          <a href="pages/catalogue.html" class="link-arrow">Explore Full Catalogue <span aria-hidden="true">&rarr;</span></a>
+        </div>
+
+        <div class="products-grid" id="featuredProductsGrid">
+          <!-- Populated from js/products.js -->
+        </div>
+
+        <p class="demo-catalogue-note">
+          Demonstration catalogue selection &mdash; sample SKUs and technical dimensions are presented for design preview until official HAYCERAMICS product sheets are supplied.
+        </p>
+      </div>
+    </section>
+
+    <!-- ====================================================================
+         SECTION E: DESIGN INSPIRATION (ARCHITECTURAL EDITORIAL MOSAIC)
+         ==================================================================== -->
+    <section class="section section--off-white" id="inspiration">
+      <div class="container">
+        <div class="section-header reveal">
+          <div>
+            <span class="eyebrow">Design Inspiration</span>
+            <h2 class="section-title">Spaces Defined by Continuity</h2>
+            <p class="section-subtitle">See how large-format ceramic slabs compose calm residential sanctuaries and commanding architectural environments.</p>
+          </div>
+          <a href="pages/inspiration.html" class="link-arrow">Explore Inspiration Gallery <span aria-hidden="true">&rarr;</span></a>
+        </div>
+
+        <div class="inspiration-mosaic">
+          <a href="pages/inspiration.html#living" class="inspiration-tile inspiration-tile--tall reveal">
+            <img src="static/images/living-calacatta-floor.jpg" alt="Contemporary residence with luminous Calacatta Gold floor tiles" loading="lazy">
+            <div class="inspiration-tile__caption">
+              <span class="inspiration-tile__space">Residential Living</span>
+              <h3 class="inspiration-tile__title">Luminous Open-Plan Salons</h3>
+              <p class="inspiration-tile__meta">Calacatta Oro Imperiale &middot; 120 &times; 278 cm Polished</p>
+            </div>
+          </a>
+
+          <a href="pages/inspiration.html#kitchen" class="inspiration-tile reveal reveal-delay-1">
+            <img src="static/images/kitchen-marble-island.jpg" alt="Bespoke sculpted marble-effect kitchen island" loading="lazy">
+            <div class="inspiration-tile__caption">
+              <span class="inspiration-tile__space">Bespoke Kitchens</span>
+              <h3 class="inspiration-tile__title">Sculpted Monolithic Islands</h3>
+              <p class="inspiration-tile__meta">Statuario Blanco Seda &middot; Seamless Worktop &amp; Cladding</p>
+            </div>
+          </a>
+
+          <a href="pages/inspiration.html#commercial" class="inspiration-tile inspiration-tile--crop-upper reveal reveal-delay-2">
+            <img src="static/images/lobby-dark-marble.jpg" alt="Double-height luxury hotel lobby clad in dark gold-veined marble slabs" loading="lazy">
+            <div class="inspiration-tile__caption">
+              <span class="inspiration-tile__space">Hospitality &amp; Commercial</span>
+              <h3 class="inspiration-tile__title">Architectural Grand Lobbies</h3>
+              <p class="inspiration-tile__meta">Nero Marquina Aura &middot; Bookmatched Feature Wall</p>
+            </div>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ====================================================================
+         SECTION F: INTERACTIVE 2D VIRTUAL SHOWROOM FEATURE
+         ==================================================================== -->
+    <section class="section section--black" id="virtual-showroom">
+      <div class="container">
+        <div class="showroom-feature">
+          <div class="reveal">
+            <span class="eyebrow">Interactive 2D Visualiser</span>
+            <h2 class="section-title">Experience Every Surface in Situ</h2>
+            <p class="section-subtitle">
+              Preview HAYCERAMICS floor and wall pairings across curated residential room templates before specifying your project. Adjust tile scale, compare finishes side by side and export a visual preview.
+            </p>
+            <ul class="showroom-feature__list">
+              <li>Four architectural templates: Living Room, Kitchen, Bedroom &amp; Bathroom</li>
+              <li>Independent floor and accent wall surface selection</li>
+              <li>Live tile scale adjustment and split-screen comparison mode</li>
+              <li>Instant PNG preview download and quotation handoff</li>
+            </ul>
+            <a href="pages/showroom.html" class="btn btn--gold">Launch Virtual Showroom</a>
+          </div>
+
+          <div class="showroom-preview reveal reveal-delay-2">
+            <div class="showroom-preview__stage">
+              <img id="showroomPreviewImg" src="static/images/lounge-calacatta-bar.webp" alt="Calacatta Oro Imperiale room visualisation preview" loading="lazy">
+              <span class="showroom-preview__badge" id="showroomPreviewBadge">Calacatta Oro Imperiale</span>
+            </div>
+            <div class="showroom-preview__bar">
+              <span class="showroom-preview__label">Quick Preview</span>
+              <div class="showroom-preview__swatches" role="group" aria-label="Preview tile surface">
+                <button type="button" class="swatch-btn is-active" aria-pressed="true" data-preview-src="static/images/lounge-calacatta-bar.webp" data-preview-label="Calacatta Oro Imperiale">
+                  <span class="swatch-btn__chip" style="background: linear-gradient(135deg, #FAF9F6 55%, #B99A5D 100%);"></span>
+                  Marble
+                </button>
+                <button type="button" class="swatch-btn" aria-pressed="false" data-preview-src="static/images/collection-stone-effect.jpg" data-preview-label="Travertino Almería Sand">
+                  <span class="swatch-btn__chip" style="background: #D8CBB8;"></span>
+                  Stone
+                </button>
+                <button type="button" class="swatch-btn" aria-pressed="false" data-preview-src="static/images/kitchen-minimal-stone.webp" data-preview-label="Cemento Grafito Monolith">
+                  <span class="swatch-btn__chip" style="background: #53544E;"></span>
+                  Concrete
+                </button>
+                <button type="button" class="swatch-btn" aria-pressed="false" data-preview-src="static/images/collection-metallic-effect.jpg" data-preview-label="Bronce Oxidado Atelier">
+                  <span class="swatch-btn__chip" style="background: linear-gradient(135deg, #3A3229 0%, #947744 100%);"></span>
+                  Bronze
+                </button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ====================================================================
+         SECTION G: DEDICATED BRAND FILM / SHOWROOM VIDEO
+         ==================================================================== -->
+    <section class="section section--warm-white" id="brand-film">
+      <div class="container">
+        <div class="section-header section-header--centered reveal">
+          <span class="eyebrow eyebrow--centered">Warehouse Tour</span>
+          <h2 class="section-title">Take a Tour Inside the HAYCERAMICS Warehouse</h2>
+          <p class="section-subtitle">Explore our curated Spanish tile collections, large-format porcelain slabs and refined architectural surfaces up close inside the HAYCERAMICS warehouse.</p>
+        </div>
+
+        <div class="brand-film-wrapper reveal" id="brandFilmWrapper">
+          <img src="static/images/kitchen-minimal-stone.webp" alt="HAYCERAMICS warehouse tour preview" class="brand-film__fallback">
+          <video
+            id="brandFilmVideo"
+            class="brand-film__video"
+            muted
+            loop
+            playsinline
+            preload="metadata"
+            poster="static/images/kitchen-minimal-stone.webp">
+            <source src="static/videos/brand-showcase.mp4" type="video/mp4">
+          </video>
+          <div class="brand-film__overlay">
+            <button type="button" class="brand-film__play-btn" id="brandFilmToggle" aria-label="Play warehouse tour video">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><polygon points="7,4 20,12 7,20"></polygon></svg>
+            </button>
+            <h3 class="brand-film__title">Watch the Warehouse Tour</h3>
+            <p class="brand-film__caption">Step inside the HAYCERAMICS warehouse to discover the scale, textures and craftsmanship of our collections.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ====================================================================
+         SECTION H: PROJECT GALLERY (RESIDENTIAL & COMMERCIAL)
+         ==================================================================== -->
+    <section class="section section--off-white" id="projects">
+      <div class="container">
+        <div class="section-header reveal">
+          <div>
+            <span class="eyebrow">Selected Applications</span>
+            <h2 class="section-title">Architectural Project Gallery</h2>
+            <p class="section-subtitle">Curated residential residences and grand hospitality spaces realised with large-format porcelain surfaces.</p>
+          </div>
+          <a href="pages/inspiration.html#projects" class="link-arrow">All Projects <span aria-hidden="true">&rarr;</span></a>
+        </div>
+
+        <div class="projects-grid">
+          <a href="pages/inspiration.html#projects" class="project-card reveal reveal-delay-1">
+            <div class="project-card__media">
+              <img src="static/images/lounge-calacatta-bar.webp" alt="Private Wine Lounge featuring Calacatta Gold porcelain cladding" loading="lazy">
+            </div>
+            <span class="project-card__category">Private Residence &middot; Interior Lounge</span>
+            <h3 class="project-card__title">Villa Solano Private Salon</h3>
+            <p class="project-card__meta">Bookmatched Calacatta Gold bar island, illuminated cellar cladding and honed limestone flooring.</p>
+          </a>
+
+          <a href="pages/inspiration.html#projects" class="project-card reveal reveal-delay-2">
+            <div class="project-card__media">
+              <img src="static/images/ballroom-grand-marble.jpg" alt="Grand commercial ballroom with expansive inlaid marble-effect porcelain floors" loading="lazy">
+            </div>
+            <span class="project-card__category">Commercial &middot; Grand Hospitality</span>
+            <h3 class="project-card__title">Palacio Aurelia Grand Hall</h3>
+            <p class="project-card__meta">High-traffic polished marble-effect porcelain flooring arranged in refined geometric borders.</p>
+          </a>
+
+          <a href="pages/inspiration.html#projects" class="project-card reveal reveal-delay-1">
+            <div class="project-card__media">
+              <img src="static/images/kitchen-noir-counter.jpg" alt="Contemporary kitchen with dark marble countertops and glossy ceramic flooring" loading="lazy">
+            </div>
+            <span class="project-card__category">Private Residence &middot; Culinary Space</span>
+            <h3 class="project-card__title">Residencia Marbella Kitchen</h3>
+            <p class="project-card__meta">Dark veined porcelain worktops paired with crisp large-format glossy floor tiles.</p>
+          </a>
+
+          <a href="pages/inspiration.html#projects" class="project-card reveal reveal-delay-2">
+            <div class="project-card__media">
+              <img src="static/images/collection-stone-effect.jpg" alt="Mediterranean coastal villa living room clad in warm travertine slabs" loading="lazy">
+            </div>
+            <span class="project-card__category">Coastal Architecture &middot; Living Sanctuary</span>
+            <h3 class="project-card__title">Casa Brisa Coastal Pavilion</h3>
+            <p class="project-card__meta">Continuous floor-to-wall honed travertine porcelain slabs framing Mediterranean views.</p>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ====================================================================
+         SECTION I: CONTACT / ENQUIRY CALL TO ACTION
+         ==================================================================== -->
+    <section class="section section--charcoal cta-band" id="enquiry-cta">
+      <div class="container">
+        <div class="cta-band__inner reveal">
+          <div class="cta-band__copy">
+            <span class="eyebrow">Private &amp; Trade Enquiries</span>
+            <h2 class="section-title">Specify HAYCERAMICS for Your Next Space</h2>
+            <p class="section-subtitle">
+              Connect with our architectural advisory desk to request sample boxes, technical sheets or a private showroom appointment.
+            </p>
+          </div>
+          <div class="cta-band__actions">
+            <a href="pages/contact.html" class="btn btn--gold">Request Consultation</a>
+            <a href="pages/catalogue.html" class="btn btn--outline-light">Browse Catalogue</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ======================================================================
+       SECTION J: REFINED MULTI-COLUMN ARCHITECTURAL FOOTER
+       ====================================================================== -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <img src="static/logos/hayceramics-logo-light.png" alt="HAYCERAMICS Spanish Tiles" class="footer-brand__logo">
+          <p class="footer-brand__text">
+            Spanish architectural ceramic and porcelain surfaces created for timeless luxury residential, hospitality and commercial projects.
+          </p>
+          <div class="footer-social">
+            <a class="footer-social__link" href="https://www.instagram.com/" target="_blank" rel="noopener noreferrer" aria-label="Instagram">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.2c3.2 0 3.6 0 4.9.1 1.2.1 1.8.2 2.2.4.6.2 1 .5 1.4.9.4.4.7.8.9 1.4.2.4.4 1.1.4 2.2.1 1.3.1 1.6.1 4.8s0 3.6-.1 4.9c-.1 1.2-.2 1.8-.4 2.2-.2.6-.5 1-.9 1.4-.4.4-.8.7-1.4.9-.4.2-1.1.4-2.2.4-1.3.1-1.6.1-4.9.1s-3.6 0-4.9-.1c-1.2-.1-1.8-.2-2.2-.4a3.9 3.9 0 01-1.4-.9 3.9 3.9 0 01-.9-1.4c-.2-.4-.4-1.1-.4-2.2-.1-1.3-.1-1.6-.1-4.9s0-3.6.1-4.9c.1-1.2.2-1.8.4-2.2.2-.6.5-1 .9-1.4.4-.4.8-.7 1.4-.9.4-.2 1.1-.4 2.2-.4 1.3-.1 1.6-.1 4.9-.1M12 0C8.7 0 8.3 0 7.1.1 5.8.1 4.9.3 4.2.6c-.8.3-1.5.7-2.2 1.4A6 6 0 00.6 4.2C.3 4.9.1 5.8.1 7.1 0 8.3 0 8.7 0 12s0 3.7.1 4.9c.1 1.3.3 2.1.6 2.9.3.8.7 1.5 1.4 2.2.7.7 1.4 1.1 2.2 1.4.8.3 1.6.5 2.9.6 1.2.1 1.6.1 4.9.1s3.7 0 4.9-.1c1.3-.1 2.1-.3 2.9-.6.8-.3 1.5-.7 2.2-1.4.7-.7 1.1-1.4 1.4-2.2.3-.8.5-1.6.6-2.9.1-1.2.1-1.6.1-4.9s0-3.7-.1-4.9c-.1-1.3-.3-2.1-.6-2.9-.3-.8-.7-1.5-1.4-2.2A6 6 0 0019.8.6c-.8-.3-1.6-.5-2.9-.6C15.7 0 15.3 0 12 0zm0 5.8a6.2 6.2 0 100 12.4 6.2 6.2 0 000-12.4zm0 10.2a4 4 0 110-8 4 4 0 010 8zm6.4-11.9a1.4 1.4 0 100 2.9 1.4 1.4 0 000-2.9z"/></svg>
+            </a>
+            <a class="footer-social__link" href="https://www.facebook.com/" target="_blank" rel="noopener noreferrer" aria-label="Facebook">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M13.5 22v-8.8h3l.5-3.4h-3.5V7.6c0-1 .3-1.7 1.7-1.7h1.9V2.8c-.3 0-1.5-.1-2.8-.1-2.8 0-4.7 1.7-4.7 4.8v2.7H6.5v3.4h3.1V22h3.9z"/></svg>
+            </a>
+            <a class="footer-social__link" href="https://www.pinterest.com/" target="_blank" rel="noopener noreferrer" aria-label="Pinterest">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12.2 2C6.5 2 3.5 5.9 3.5 10.1c0 2.1 1.1 4.7 2.9 5.5.3.1.5.1.6-.2l.5-2c0-.2 0-.3-.1-.5-.6-.7-1-2-1-3.2 0-3.1 2.3-6 6.2-6 3.4 0 5.7 2.2 5.7 5.4 0 3.7-1.9 6.3-4.3 6.3-1.3 0-2.3-1.1-2-2.5.4-1.6 1.1-3.3 1.1-4.5 0-1-.6-1.9-1.7-1.9-1.4 0-2.5 1.4-2.5 3.3 0 1.2.4 2 .4 2l-1.6 6.9c-.4 1.8-.1 4.2 0 4.4 0 .1.2.2.3.1.1-.2 1.8-2.3 2.3-4.2l.9-3.4c.5.9 1.8 1.6 3.2 1.6 4.2 0 7.2-3.9 7.2-8.7C21.7 5.5 17.8 2 12.2 2z"/></svg>
+            </a>
+            <a class="footer-social__link" href="https://www.youtube.com/" target="_blank" rel="noopener noreferrer" aria-label="YouTube">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M23.5 6.2a3 3 0 00-2.1-2.1C19.5 3.6 12 3.6 12 3.6s-7.5 0-9.4.5A3 3 0 00.5 6.2 31.2 31.2 0 000 12a31.2 31.2 0 00.5 5.8 3 3 0 002.1 2.1c1.9.5 9.4.5 9.4.5s7.5 0 9.4-.5a3 3 0 002.1-2.1A31.2 31.2 0 0024 12a31.2 31.2 0 00-.5-5.8zM9.6 15.6V8.4l6.3 3.6-6.3 3.6z"/></svg>
+            </a>
+            <a class="footer-social__link" href="https://wa.me/34000000000" data-whatsapp-link target="_blank" rel="noopener noreferrer" aria-label="WhatsApp">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20.52 3.48A11.82 11.82 0 0012.06 0C5.5 0 .16 5.34.16 11.9c0 2.1.55 4.15 1.59 5.95L0 24l6.33-1.66a11.86 11.86 0 005.73 1.46h.01c6.56 0 11.9-5.34 11.9-11.9 0-3.18-1.24-6.17-3.45-8.42zm-8.46 18.3h-.01a9.87 9.87 0 01-5.04-1.38l-.36-.21-3.76.99 1-3.66-.24-.38a9.86 9.86 0 01-1.51-5.24c0-5.45 4.44-9.89 9.9-9.89 2.64 0 5.13 1.03 6.99 2.9a9.82 9.82 0 012.9 7c0 5.45-4.44 9.87-9.87 9.87zm5.42-7.41c-.3-.15-1.76-.87-2.03-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.94 1.17-.17.2-.35.22-.64.07-.3-.15-1.26-.46-2.4-1.48-.89-.79-1.49-1.77-1.66-2.07-.17-.3-.02-.46.13-.61.13-.13.3-.35.45-.52.15-.17.2-.3.3-.5.1-.2.05-.37-.02-.52-.08-.15-.67-1.61-.92-2.21-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.07-.8.37-.27.3-1.04 1.02-1.04 2.48s1.07 2.88 1.22 3.08c.15.2 2.1 3.21 5.09 4.5.71.31 1.27.49 1.7.63.71.23 1.36.2 1.87.12.57-.09 1.76-.72 2.01-1.41.25-.69.25-1.29.17-1.41-.07-.13-.27-.2-.57-.35z"/></svg>
+            </a>
+          </div>
+        </div>
+
+        <div>
+          <h3 class="footer-col__title">Collections</h3>
+          <ul class="footer-links">
+            <li><a href="pages/catalogue.html?collection=marble-effect">Marble Effect</a></li>
+            <li><a href="pages/catalogue.html?collection=stone-effect">Stone Effect</a></li>
+            <li><a href="pages/catalogue.html?collection=concrete-effect">Concrete Effect</a></li>
+            <li><a href="pages/catalogue.html?collection=wood-effect">Wood Effect</a></li>
+            <li><a href="pages/catalogue.html?collection=metallic-finishes">Metallic Finishes</a></li>
+            <li><a href="pages/catalogue.html?collection=contemporary-surfaces">Contemporary Surfaces</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h3 class="footer-col__title">Explore</h3>
+          <ul class="footer-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="pages/catalogue.html">Product Catalogue</a></li>
+            <li><a href="pages/inspiration.html">Design Inspiration</a></li>
+            <li><a href="pages/showroom.html">2D Virtual Showroom</a></li>
+            <li><a href="pages/about.html">About HAYCERAMICS</a></li>
+            <li><a href="pages/account.html">Customer Account</a></li>
+            <li><a href="pages/contact.html">Contact &amp; Enquiries</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h3 class="footer-col__title">Showroom &amp; Contact</h3>
+          <ul class="footer-contact-list">
+            <li>
+              <strong>Flagship Showroom (Placeholder)</strong>
+              Showroom Address To Be Confirmed
+            </li>
+            <li>
+              <strong>Telephone (Placeholder)</strong>
+              +34 000 000 000
+            </li>
+            <li>
+              <strong>Enquiries (Placeholder)</strong>
+              showroom@hayceramics-demo.example
+            </li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <span>&copy; 2026 HAYCERAMICS. Interactive Frontend Concept Demonstration.</span>
+        <div class="footer-bottom__legal">
+          <a href="pages/about.html">Brand Philosophy</a>
+          <a href="pages/contact.html">Showroom Appointments</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Vanilla JavaScript Modules -->
+  <script src="js/config.js?v=4"></script>
+  <script src="js/products.js?v=4"></script>
+  <script src="js/auth.js?v=4"></script>
+  <script src="js/store.js?v=4"></script>
+  <script src="js/navigation.js?v=4"></script>
+  <script src="js/main.js?v=4"></script>
+</body>
+</html>

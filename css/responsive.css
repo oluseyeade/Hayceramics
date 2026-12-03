@@ -1,0 +1,270 @@
+/* ==========================================================================
+   HAYCERAMICS — Responsive Architecture
+   Deliberately adapted for Large Desktop, Laptop, Tablet & Mobile
+   ========================================================================== */
+
+/* Standard Laptop & Compact Desktop */
+@media (max-width: 1240px) {
+  .nav-group {
+    gap: 1.15rem;
+  }
+
+  .nav-link {
+    font-size: 0.7rem;
+    letter-spacing: 0.12em;
+  }
+
+  .header-logo {
+    width: 185px;
+    height: 40px;
+  }
+
+  .mega-dropdown__grid {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}
+
+/* Tablet Landscape & Below — Switch to Mobile Nav while keeping Logo Mathematically Centred */
+@media (max-width: 1080px) {
+  :root {
+    --header-height: 78px;
+    --header-height-scrolled: 70px;
+  }
+
+  .nav-group--left,
+  .nav-group--right .nav-link {
+    display: none;
+  }
+
+  .nav-utilities {
+    margin-left: 0;
+    padding-left: 0;
+    border-left: none;
+  }
+
+  .mobile-menu-toggle {
+    display: inline-flex;
+  }
+
+  .header-logo {
+    width: 176px;
+    height: 38px;
+  }
+
+  /* Hide fixed left social rail on tablets & mobile so content is never covered */
+  .social-rail {
+    display: none;
+  }
+
+  /* Tablet Hero Carousel Spacing: keep CTAs cleanly above dock & avoid scroll-cue overlap */
+  .hero__content {
+    padding-bottom: 9.5rem;
+  }
+
+  .hero__scroll {
+    display: none;
+  }
+
+  .hero-carousel__dock {
+    left: var(--gutter);
+    right: var(--gutter);
+    bottom: 2.25rem;
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-between;
+  }
+
+  .products-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .showroom-feature {
+    grid-template-columns: 1fr;
+    gap: 2.5rem;
+  }
+
+  .footer-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+/* Tablet Portrait */
+@media (max-width: 860px) {
+  .intro-pillars {
+    grid-template-columns: 1fr;
+    gap: 1.75rem;
+  }
+
+  .collections-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .inspiration-mosaic {
+    grid-template-columns: 1fr;
+    grid-template-rows: auto;
+  }
+
+  .inspiration-tile--tall {
+    grid-row: auto;
+  }
+
+  .inspiration-tile {
+    min-height: 320px;
+  }
+
+  .projects-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .cta-band__inner {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .search-results {
+    grid-template-columns: 1fr;
+  }
+
+  .brand-film-wrapper {
+    width: 100%;
+    aspect-ratio: 16 / 10;
+    min-height: 340px;
+  }
+}
+
+/* Smartphones */
+@media (max-width: 600px) {
+  :root {
+    --header-height: 70px;
+    --header-height-scrolled: 64px;
+    --section-pad: 3.75rem;
+  }
+
+  .header-inner {
+    column-gap: 0.5rem;
+  }
+
+  .header-logo {
+    width: 126px;
+    height: 30px;
+  }
+
+  .nav-utilities {
+    gap: 0.1rem;
+  }
+
+  .header-icon-btn {
+    width: 30px;
+    height: 30px;
+  }
+
+  .header-icon-btn svg {
+    width: 16px;
+    height: 16px;
+  }
+
+  .hero {
+    align-items: center;
+  }
+
+  .hero__content {
+    padding-top: calc(var(--header-height) + 2.5rem);
+    padding-bottom: 6.5rem;
+  }
+
+  .hero__actions {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .hero__actions .btn {
+    width: 100%;
+  }
+
+  .hero__controls {
+    right: var(--gutter);
+    bottom: 1.5rem;
+  }
+
+  .hero-carousel__dock {
+    left: var(--gutter);
+    right: var(--gutter);
+    bottom: 1.35rem;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 0.55rem;
+  }
+
+  .hero-carousel__bar {
+    width: 100%;
+    justify-content: space-between;
+    gap: 0.75rem;
+  }
+
+  .hero-carousel__dot {
+    width: 18px;
+  }
+
+  .hero-carousel__btn {
+    width: 36px;
+    height: 36px;
+  }
+
+  .hero-carousel__img--pos-living { object-position: 62% 60%; }
+  .hero-carousel__img--pos-bath { object-position: 44% 58%; }
+  .hero-carousel__img--pos-kitchen { object-position: 34% 62%; }
+  .hero-carousel__img--pos-modern-living { object-position: 48% 62%; }
+  .hero-carousel__img--pos-bedroom { object-position: 58% 58%; }
+  .hero-carousel__img--pos-dining { object-position: 45% 60%; }
+  .hero-carousel__img--pos-statement { object-position: 42% 58%; }
+
+  .hero__content {
+    padding-bottom: 8.25rem;
+  }
+
+  .hero__scroll {
+    display: none;
+  }
+
+  .section-header {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 1rem;
+  }
+
+  .collections-grid,
+  .products-grid,
+  .footer-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .showroom-preview__bar {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .brand-film-wrapper {
+    width: 100%;
+    min-height: 300px;
+  }
+
+  .brand-film__overlay {
+    padding: 1.25rem;
+  }
+
+  .brand-film__play-btn {
+    width: 58px;
+    height: 58px;
+    flex-shrink: 0;
+    margin-bottom: 0.9rem;
+  }
+
+  .brand-film__title {
+    font-size: 1.35rem;
+  }
+
+  .footer-bottom {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+}
