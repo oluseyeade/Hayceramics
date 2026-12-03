@@ -938,12 +938,13 @@ p {
 }
 
 /* ==========================================================================
-   STICKY VERTICAL SOCIAL MEDIA RAIL (LEFT EDGE — DESKTOP)
-   Inspired by Atlas Plan .home:social, repositioned to left edge with gold hover
+   STICKY VERTICAL SOCIAL MEDIA RAIL (RIGHT EDGE — DESKTOP)
+   Fixed right-hand vertical rail with gold hover & inward-opening tooltips
    ========================================================================== */
 .social-rail {
   position: fixed;
-  left: 0;
+  right: 0;
+  left: auto;
   top: 50%;
   transform: translateY(-50%);
   z-index: 880;
@@ -954,7 +955,7 @@ p {
   backdrop-filter: blur(8px);
   -webkit-backdrop-filter: blur(8px);
   border-top: 1px solid rgba(250, 249, 246, 0.1);
-  border-right: 1px solid rgba(250, 249, 246, 0.14);
+  border-left: 1px solid rgba(250, 249, 246, 0.14);
   border-bottom: 1px solid rgba(250, 249, 246, 0.1);
   padding: 0.75rem 0.25rem;
   transition: background-color var(--transition-fast), opacity var(--transition-fast);
@@ -990,14 +991,15 @@ p {
 
 .social-rail__link:hover {
   color: var(--color-gold);
-  transform: translateX(2px);
+  transform: translateX(-2px);
 }
 
 .social-rail__tooltip {
   position: absolute;
-  left: calc(100% + 10px);
+  right: calc(100% + 10px);
+  left: auto;
   top: 50%;
-  transform: translateY(-50%) translateX(-4px);
+  transform: translateY(-50%) translateX(4px);
   background-color: var(--color-black);
   color: var(--color-warm-white);
   border: 1px solid rgba(185, 154, 93, 0.45);
@@ -1268,6 +1270,14 @@ p {
 
 .hero__inner {
   max-width: 780px;
+}
+
+.hero__copy {
+  transition: opacity 0.38s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.hero__copy.is-transitioning {
+  opacity: 0;
 }
 
 .hero__brand-tag {

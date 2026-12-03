@@ -17,10 +17,14 @@
     const pauseBtn = document.getElementById('heroPauseBtn');
     const counterEl = document.getElementById('heroSlideCounter');
     const captionEl = document.getElementById('heroSlideCaption');
+    const heroCopyEl = document.getElementById('heroCopy');
+    const heroTitleEl = document.getElementById('heroSlideTitle');
+    const heroSubtitleEl = document.getElementById('heroSlideSubtitle');
 
     const INTERVAL_MS = 6000;
     let currentIndex = 0;
     let timerId = null;
+    let captionTimerId = null;
     let userPaused = false;
     let pointerHover = false;
 
@@ -87,8 +91,30 @@
       currentIndex = nextIndex;
       const totalStr = String(slides.length).padStart(2, '0');
       const curStr = String(currentIndex + 1).padStart(2, '0');
+      const activeSlide = slides[currentIndex];
       if (counterEl) counterEl.textContent = curStr + ' / ' + totalStr;
-      if (captionEl) captionEl.textContent = slides[currentIndex].dataset.slideLabel || '';
+      if (captionEl) captionEl.textContent = activeSlide.dataset.slideLabel || '';
+
+      /* Synchronise hero headline & supporting text with active slide */
+      const nextTitle = activeSlide.dataset.slideTitle || '';
+      const nextSubtitle = activeSlide.dataset.slideSubtitle || '';
+      if (heroTitleEl && heroSubtitleEl && nextTitle) {
+        if (captionTimerId) {
+          clearTimeout(captionTimerId);
+          captionTimerId = null;
+        }
+        if (prefersReducedMotion || !heroCopyEl) {
+          heroTitleEl.textContent = nextTitle;
+          heroSubtitleEl.textContent = nextSubtitle;
+        } else {
+          heroCopyEl.classList.add('is-transitioning');
+          captionTimerId = setTimeout(() => {
+            heroTitleEl.textContent = nextTitle;
+            heroSubtitleEl.textContent = nextSubtitle;
+            heroCopyEl.classList.remove('is-transitioning');
+          }, 220);
+        }
+      }
 
       // Quietly pre-warm the upcoming slide so the next crossfade is instant
       preloadSlide(currentIndex + 1);

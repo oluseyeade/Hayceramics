@@ -15,7 +15,7 @@
   <link rel="preload" as="image" href="static/images/hero-brown-living-room.jpg" fetchpriority="high">
 
   <!-- Core Stylesheets -->
-  <link rel="stylesheet" href="css/style.css?v=5">
+  <link rel="stylesheet" href="css/style.css?v=7">
   <link rel="stylesheet" href="css/pages.css?v=5">
   <link rel="stylesheet" href="css/animations.css?v=5">
   <link rel="stylesheet" href="css/responsive.css?v=5">
@@ -243,7 +243,13 @@
       aria-roledescription="carousel"
       aria-label="HAYCERAMICS Luxury Spanish Porcelain Interiors">
       <div class="hero__media hero-carousel__track">
-        <figure class="hero-carousel__slide is-active" data-slide-index="0" data-slide-label="Luxury Brown Living Room" aria-hidden="false">
+        <figure
+          class="hero-carousel__slide is-active"
+          data-slide-index="0"
+          data-slide-label="Luxury Brown Living Room"
+          data-slide-title="The Art of Refined Surfaces"
+          data-slide-subtitle="Discover exceptional ceramic surfaces designed to transform spaces into timeless expressions of elegance."
+          aria-hidden="false">
           <img
             src="static/images/hero-brown-living-room.jpg"
             alt="Spacious luxury brown and chocolate contemporary living room with large-format polished veined Spanish porcelain floor tiles and Emperador marble-effect fireplace wall"
@@ -253,7 +259,13 @@
             decoding="async">
         </figure>
 
-        <figure class="hero-carousel__slide" data-slide-index="1" data-slide-label="Luxury Spanish Porcelain Bathroom" aria-hidden="true">
+        <figure
+          class="hero-carousel__slide"
+          data-slide-index="1"
+          data-slide-label="Luxury Spanish Porcelain Bathroom"
+          data-slide-title="Elegance Begins Beneath Your Feet."
+          data-slide-subtitle="Discover the timeless beauty of premium Spanish porcelain flooring."
+          aria-hidden="true">
           <img
             src="static/images/hero-luxury-bathroom.jpg"
             alt="Luxury spacious bathroom clad wall-to-floor in cream and warm brown-veined Spanish marble-effect porcelain slabs with freestanding soaking tub and walk-in shower"
@@ -262,7 +274,13 @@
             decoding="async">
         </figure>
 
-        <figure class="hero-carousel__slide" data-slide-index="2" data-slide-label="Contemporary Luxury Kitchen" aria-hidden="true">
+        <figure
+          class="hero-carousel__slide"
+          data-slide-index="2"
+          data-slide-label="Contemporary Luxury Kitchen"
+          data-slide-title="Walls That Make a Lasting Impression."
+          data-slide-subtitle="Transform ordinary walls into extraordinary architectural statements."
+          aria-hidden="true">
           <img
             src="static/images/kitchen-minimal-stone.webp"
             alt="Spacious contemporary architectural kitchen featuring warm walnut cabinetry, monolithic matte stone-effect island and seamless large-format beige porcelain floor tiles"
@@ -271,7 +289,13 @@
             decoding="async">
         </figure>
 
-        <figure class="hero-carousel__slide" data-slide-index="3" data-slide-label="Grand Modern Living Room" aria-hidden="true">
+        <figure
+          class="hero-carousel__slide"
+          data-slide-index="3"
+          data-slide-label="Grand Modern Living Room"
+          data-slide-title="Bigger Surfaces. Bolder Statements."
+          data-slide-subtitle="Experience the sophistication of large-format porcelain with seamless visual appeal."
+          aria-hidden="true">
           <img
             src="static/images/hero-grand-modern-living.jpg"
             alt="Double-height contemporary coastal living room with expansive polished white Statuario marble-effect Spanish porcelain floor slabs and bookmatched fireplace wall"
@@ -280,7 +304,13 @@
             decoding="async">
         </figure>
 
-        <figure class="hero-carousel__slide" data-slide-index="4" data-slide-label="Luxury Master Bedroom" aria-hidden="true">
+        <figure
+          class="hero-carousel__slide"
+          data-slide-index="4"
+          data-slide-label="Luxury Master Bedroom"
+          data-slide-title="Nature’s Beauty. Porcelain’s Strength."
+          data-slide-subtitle="Enjoy the warmth of natural wood with the practical advantages of porcelain."
+          aria-hidden="true">
           <img
             src="static/images/hero-master-bedroom.jpg"
             alt="Spacious contemporary master bedroom with matte beige limestone-effect porcelain flooring and backlit bronze-veined brown marble porcelain headboard wall"
@@ -289,7 +319,13 @@
             decoding="async">
         </figure>
 
-        <figure class="hero-carousel__slide" data-slide-index="5" data-slide-label="Premium Open-Plan Dining Area" aria-hidden="true">
+        <figure
+          class="hero-carousel__slide"
+          data-slide-index="5"
+          data-slide-label="Premium Open-Plan Dining Area"
+          data-slide-title="Texture. Depth. Character."
+          data-slide-subtitle="Give your spaces a distinctive identity with exquisite wall and floor finishes."
+          aria-hidden="true">
           <img
             src="static/images/hero-dining-living.jpg"
             alt="Open-plan architectural dining and living space with continuous honed cream-and-beige Spanish porcelain floor slabs, dark walnut dining table and natural Mediterranean daylight"
@@ -298,7 +334,13 @@
             decoding="async">
         </figure>
 
-        <figure class="hero-carousel__slide" data-slide-index="6" data-slide-label="Architectural Statement Lounge" aria-hidden="true">
+        <figure
+          class="hero-carousel__slide"
+          data-slide-index="6"
+          data-slide-label="Architectural Statement Lounge"
+          data-slide-title="Designed to Inspire. Made to Endure."
+          data-slide-subtitle="Bring your architectural vision to life with exceptional Spanish tile collections."
+          aria-hidden="true">
           <img
             src="static/images/lounge-calacatta-bar.webp"
             alt="Grand contemporary architectural lounge featuring large-format Calacatta gold-veined Spanish porcelain slabs, walnut timber slats and seamless limestone-effect flooring"
@@ -313,8 +355,10 @@
       <div class="container hero__content">
         <div class="hero__inner">
           <span class="hero__brand-tag">HAYCERAMICS &mdash; Spanish Architectural Surfaces</span>
-          <h1 class="hero__title">The Art of Refined Surfaces</h1>
-          <p class="hero__subtitle">Discover exceptional ceramic surfaces designed to transform spaces into timeless expressions of elegance.</p>
+          <div class="hero__copy" id="heroCopy">
+            <h1 class="hero__title" id="heroSlideTitle">The Art of Refined Surfaces</h1>
+            <p class="hero__subtitle" id="heroSlideSubtitle">Discover exceptional ceramic surfaces designed to transform spaces into timeless expressions of elegance.</p>
+          </div>
           <div class="hero__actions">
             <a href="#collections" class="btn btn--primary-light">Explore Collections</a>
             <a href="pages/showroom.html" class="btn btn--outline-light">Enter Virtual Showroom</a>
@@ -826,6 +870,6 @@
   <script src="js/auth.js?v=4"></script>
   <script src="js/store.js?v=4"></script>
   <script src="js/navigation.js?v=4"></script>
-  <script src="js/main.js?v=4"></script>
+  <script src="js/main.js?v=6"></script>
 </body>
 </html>
